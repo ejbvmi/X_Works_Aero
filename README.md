@@ -1,6 +1,6 @@
 # X Works website
 
-Static site for **xworksaero.com**: X Works LLC (test pilot consultancy) and the SkySix pre-flight planning app.
+Static site for **xworksaero.com**: X Works LLC, a test pilot consultancy.
 
 Plain HTML and CSS. No build step.
 
@@ -12,10 +12,6 @@ Plain HTML and CSS. No build step.
 | `404.html` | Not-found page (Cloudflare Pages serves it automatically) |
 
 To preview locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
-
-## Before submitting SkySix to Apple
-
-Update the "SkySix app" section of `privacy.html` to say what the app actually collects (for example location, account details, crash reports) and match it to the App Privacy answers in App Store Connect.
 
 ## Going live on Cloudflare (free)
 
